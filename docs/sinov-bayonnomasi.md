@@ -18,6 +18,8 @@ Dalil ustunidagi “A” — shu chiqish faylidagi satr, rasm nomi — `docs/dal
 | 6 | So‘zning mashq tarixi bor | O‘chirish, keyin qaytarish | Arxivga olinadi va qaytadi | Arxivlandi, qaytarildi | A “Tarixi bor so‘z arxivlanadi” |
 | 7 | To‘plam bo‘shagan | To‘plamni o‘chirish | O‘chadi | O‘chdi | A “Bo‘sh to‘plam o‘chirildi” |
 | 50 | O‘quvchi kirgan | To‘plamni rasmsiz yaratish, keyin rasm tanlash, keyin ro‘yxatda yo‘q qiymat yuborish | Til rasmi, tanlangan rasm, xato | Yapon tili rasmi chiqdi, “Kafe” ga almashdi, noto‘g‘ri qiymatga 422 | Server javoblari |
+| 51 | Sayt yangi oynada ochiladi | Ochish, bo‘limga o‘tish, F5, ekranga bosish, “kam harakat” sozlamasi | Loader 1–2 soniya, faqat ochilishda va F5 da | Taxminan 1,7 soniya, bo‘limlar orasida chiqmadi, bosilganda yopildi, “kam harakat”da chiqmadi | Brauzerda o‘lchandi |
+| 52 | Sayt hostingda | 13 sahifani 360, 768 va 1280 pikselda ochish, yopiq fayllarni so‘rash, tokensiz POST | Siljish va xato yo‘q, fayllar yopiq, POST rad etiladi | Siljish va konsol xatosi yo‘q, 403 yoki 404, 419 | https://yodla-f0456.55fh.xyz/ |
 
 ## Validatsiya
 

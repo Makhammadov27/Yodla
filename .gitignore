@@ -1,0 +1,6 @@
+config/config.local.php
+storage/logs/*.log
+storage/uploads/*/*
+!storage/uploads/image/a1b2c3d4e5f60718293a4b5c6d7e8f01.png
+!storage/uploads/pdf/b2c3d4e5f60718293a4b5c6d7e8f0112.pdf
+!storage/uploads/video/c3d4e5f60718293a4b5c6d7e8f011223.mp4

@@ -1,0 +1,89 @@
+OK   Noto‘g‘ri parol rad etiladi
+OK   To‘g‘ri parol bilan kirildi, sessiya ID yangilandi
+OK   Cookie HttpOnly va SameSite
+OK   Sahifalar ochiladi: mehmon [10 ta]
+OK   Sahifalar ochiladi: o‘quvchi [9 ta]
+OK   Sahifalar ochiladi: admin [6 ta]
+OK   Mavjud bo‘lmagan manzil 404
+OK   Mavjud bo‘lmagan so‘z 404
+OK   GET orqali o‘chirib bo‘lmaydi (405)
+OK   Mehmon kabinetdan kirishga yo‘naltiriladi
+OK   O‘quvchi admin sahifasiga kira olmaydi (403)
+OK   Muharrir admin sahifasiga kira olmaydi (403)
+OK   O‘quvchi admin amalini bajara olmaydi (403)
+OK   O‘quvchi umumiy so‘zni o‘zgartira olmaydi (403)
+OK   O‘quvchi ochiq to‘plam yarata olmaydi
+OK   Ro‘yxatdan o‘tishda admin rolini olib bo‘lmaydi
+OK   Begona shaxsiy to‘plam ochilmaydi (404)
+OK   Begona shaxsiy so‘z ochilmaydi (404)
+OK   Begona to‘plam o‘zgarmaydi (403)
+OK   Begona mashq natijasi ochilmaydi (404)
+OK   Begona shaxsiy so‘z qidiruvda va CSVda yo‘q
+OK   To‘plam yaratildi
+OK   To‘plam tahrirlandi
+OK   So‘z yaratildi [/words/83]
+OK   Skript oddiy matn bo‘lib chiqadi
+OK   Takroriy so‘z rad etiladi (422)
+OK   Bo‘sh maydon rad etiladi (422)
+OK   Begona to‘plamga so‘z qo‘shilmaydi (422)
+OK   CSV: formula xavfsiz matnga aylanadi
+OK   So‘zi bor to‘plam o‘chirilmaydi
+OK   So‘z tahrirlandi
+OK   Tarixi yo‘q so‘z o‘chirildi
+OK   Tarixi bor so‘z arxivlanadi va qaytariladi
+OK   Bo‘sh to‘plam o‘chirildi
+OK   Qidiruv [2 ta]
+OK   Ikki filtr birga [6 ta]
+OK   Bo‘sh natija xabari
+OK   Saralash
+OK   Ruxsat etilmagan saralash ustuni xavfsiz
+OK   Sahifalash
+OK   SQLga o‘xshash qidiruv xavfsiz
+OK   CSV filtrga mos, UTF-8 [10 satr]
+OK   Reja CSVsi ekrandagi filtrga teng [9 = 9]
+OK   Tokensiz so‘rov rad etiladi (419)
+OK   Yuklanadi: a.png
+OK   Yuklanadi: b.pdf
+OK   Yuklanadi: c.mp4
+OK   Rad etiladi: soxta-rasm.jpg [Fayl mazmuni kengaytmasiga mos emas.]
+OK   Rad etiladi: katta-rasm.png [Rasm hajmi 2 MB dan oshmasligi kerak.]
+OK   Rad etiladi: shell.php [Faqat JPG, PNG, WEBP, PDF yoki MP4 fayl yuklash mumkin.]
+OK   Rad etiladi: pdf.png [Fayl mazmuni kengaytmasiga mos emas.]
+OK   Chegaradan katta so‘rov tushunarli xato beradi (413)
+OK   Almashtirish: eski fayl diskdan o‘chadi, yangisi bor
+OK   Boshqa turdagi faylga almashmaydi (422)
+OK   Olib tashlash: baza va disk mos
+OK   Fayl qidiruvi
+OK   Shaxsiy fayl begonaga ochilmaydi (404)
+OK   Video bo‘lib uzatiladi (206)
+OK   Xabar saqlandi va test pochtaga bordi [sent]
+OK   Xabar administratorga ko‘rinadi
+OK   Mashq boshlandi [/exercises/13]
+OK   Ikkinchi mashq ochilmaydi, faoliga qaytaradi
+OK   Variantlar 4 ta va takrorlanmaydi
+OK   Sahifa yangilansa variantlar tartibi o‘zgarmaydi
+OK   Begona mashqqa javob berib bo‘lmaydi (404)
+OK   Uch marta bir vaqtda yuborilgan javob bir marta hisoblanadi
+OK   To‘g‘ri javob: keyingi sana ertaga
+OK   Mashq yakunlandi, 1/5 to‘g‘ri
+OK   Yakunlangan mashqqa javob qabul qilinmaydi
+OK   Noto‘g‘ri javob: unutish soni oshadi
+OK   Yozma javob: kirillcha bitta harf xatosi kechiriladi [улица]
+OK   Muddati kelgan so‘zlar mashqi
+--------------
+insert into words(deck_id,term,translation,created_by) values(9999,'a','b',1)
+--------------
+
+ERROR 1452 (23000) at line 1: Cannot add or update a child row: a foreign key constraint fails (`yodla`.`words`, CONSTRAINT `fk_words_deck` FOREIGN KEY (`deck_id`) REFERENCES `decks` (`id`))
+--------------
+insert into words(deck_id,term,translation,created_by) values(1,'luggage','b',1)
+--------------
+
+ERROR 1062 (23000) at line 1: Duplicate entry '1-luggage' for key 'uq_words_deck_term'
+OK   Takrorlanmas va tashqi kalit cheklovi
+OK   Chiqqandan keyin eski sessiya ishlamaydi
+OK   Ketma-ket xato parollar cheklanadi (429)
+OK   Bloklangan hisob kira olmaydi
+OK   CSP va nosniff sarlavhalari
+
+Jami: 77 OK, 0 XATO
